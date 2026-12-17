@@ -33,20 +33,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: `/blog/${post.slug}`,
     keywords: post.keywords,
     image: post.image,
-    locale: post.lang === "id" ? "id_ID" : post.lang === "ar" ? "ar_SA" : "en_US",
+    locale: post.lang === "id" ? "id_ID" : post.lang === "ar" ? "ar_SA" : post.lang === "ms" ? "ms_MY" : "en_US",
     article: { publishedAt: post.publishedAt, modifiedAt: post.updatedAt },
   });
 }
 
 function formatDate(iso: string, locale: string): string {
-  const tag = locale === "id" ? "id-ID" : locale === "ar" ? "ar-SA" : "en-GB";
+  const tag = locale === "id" ? "id-ID" : locale === "ar" ? "ar-SA" : locale === "ms" ? "ms-MY" : "en-GB";
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString(tag, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
 
 export default async function BlogPostPage({ params }: Props) {
   const post = await getPost(params);
   const route = ROUTE_BY_SLUG[post.relatedRoute];
-  const related = BLOG_POSTS.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const related = BLOG_POSTS.filter((p) => p.slug !== post.slug)
+    .sort((a, b) => Number(b.lang === post.lang) - Number(a.lang === post.lang))
+    .slice(0, 3);
   const crumbs = [
     { name: "Home", href: "/" },
     { name: "Blog", href: "/blog" },
@@ -54,18 +56,24 @@ export default async function BlogPostPage({ params }: Props) {
   ];
   const isId = post.lang === "id";
   const isAr = post.lang === "ar";
+  const isMs = post.lang === "ms";
+  const isNewGuide = Boolean(post.references?.length);
   const waHref = whatsappLink(
     isAr
       ? `السلام عليكم، قرأت مقال "${post.title}" وأرغب في الاستفسار عن الحجز (من الموقع)`
       : isId
         ? `Assalamu alaikum, saya membaca artikel "${post.title}" dan ingin bertanya tentang pemesanan (dari website)`
-        : `Assalamu alaikum, I read your guide "${post.title}" and would like to ask about a booking (from website)`,
+        : isMs
+          ? `Assalamualaikum, saya membaca panduan "${post.title}" dan ingin semak pilihan pengangkutan.`
+          : `Assalamu alaikum, I read your guide "${post.title}" and would like to ask about a booking (from website)`,
   );
   const L = isAr
     ? { updated: "آخر تحديث", minRead: "دقائق للقراءة", summary: "الخلاصة", faq: "الأسئلة الشائعة", ask: "تواصل عبر واتساب", book: "احجز أونلاين", bookTitle: "احجز هذه الرحلة مع بركة", more: "مقالات أخرى", credit: "الصورة" }
     : isId
       ? { updated: "Diperbarui", minRead: "menit baca", summary: "Ringkasan", faq: "Pertanyaan yang sering diajukan", ask: "Tanya di WhatsApp", book: "Pesan online", bookTitle: "Pesan perjalanan ini bersama Barakah", more: "Artikel lainnya", credit: "Foto" }
-      : { updated: "Updated", minRead: "min read", summary: "Quick answer", faq: "Frequently asked questions", ask: "Ask on WhatsApp", book: "Book online", bookTitle: "Book this trip with Barakah", more: "More guides", credit: "Photo" };
+      : isMs
+        ? { updated: "Dikemas kini", minRead: "minit bacaan", summary: "Jawapan ringkas", faq: "Soalan lazim", ask: "Tanya melalui WhatsApp", book: "Hantar pertanyaan", bookTitle: "Semak pilihan perjalanan", more: "Panduan lain", credit: "Foto" }
+        : { updated: "Updated", minRead: "min read", summary: "Quick answer", faq: "Frequently asked questions", ask: "Ask on WhatsApp", book: "Book online", bookTitle: "Book this trip with Barakah", more: "More guides", credit: "Photo" };
 
   return (
     <>
@@ -148,19 +156,39 @@ export default async function BlogPostPage({ params }: Props) {
             </section>
           )}
 
-          {route && (
+          {post.references && post.references.length > 0 && (
+            <section className="mt-12">
+              <h2 className="text-2xl font-black text-slate-900 mb-4">{isId ? "Sumber dan panduan terkait" : isMs ? "Sumber dan panduan berkaitan" : "Sources and related guides"}</h2>
+              <ul className="list-disc pl-6 space-y-2 text-slate-700">
+                {post.references.map((ref) => (
+                  <li key={ref.href}>
+                    <a href={ref.href} className="font-semibold underline underline-offset-4">{ref.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {(route || isNewGuide) && (
             <aside className="mt-14 bg-white rounded-3xl p-8 border border-slate-200 text-center">
-              <h2 className="text-xl font-black text-slate-900 mb-2">{L.bookTitle}</h2>
+              <h2 className="text-xl font-black text-slate-900 mb-2">{isNewGuide && isId ? "Tanyakan pilihan perjalanan" : L.bookTitle}</h2>
               <p className="text-slate-600 mb-6">
-                See the fares and vehicles for <Link href={`/${route.slug}`} className="underline font-bold">{route.title}</Link>, or
-                message us with your dates and group size.
+                {isNewGuide && (isId || isMs) ? (
+                  <>
+                    {route && <><Link href={`/${route.slug}`} className="underline font-bold">{route.title}</Link>{". "}</>}
+                    {isId ? "Tanyakan ketersediaan dengan tanggal, lokasi penjemputan, jumlah penumpang dan bagasi. Pertanyaan belum berarti pesanan dikonfirmasi."
+                      : "Semak ketersediaan dengan tarikh, lokasi jemput, bilangan penumpang dan bagasi. Pertanyaan bukan pengesahan tempahan."}
+                  </>
+                ) : (
+                  route && <>See the fares and vehicles for <Link href={`/${route.slug}`} className="underline font-bold">{route.title}</Link>, or message us with your dates and group size.</>
+                )}
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href={waHref} className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[var(--yellow-main)] text-black hover:bg-yellow-500 font-black px-8 py-4 rounded-xl transition-colors">
                   <MessageCircle size={20} /> {L.ask}
                 </a>
                 <Link href="/book" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white border-2 border-slate-200 text-slate-800 hover:bg-slate-50 font-black px-8 py-4 rounded-xl transition-colors">
-                  <CalendarCheck size={20} /> {L.book}
+                  <CalendarCheck size={20} /> {isNewGuide && isId ? "Kirim pertanyaan" : L.book}
                 </Link>
               </div>
             </aside>
