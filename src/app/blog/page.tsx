@@ -49,9 +49,10 @@ export default function BlogIndexPage() {
                     {post.category}
                     {post.lang === "id" && " · Bahasa Indonesia"}
                     {post.lang === "ar" && " · العربية"}
+                    {post.lang === "ms" && " · Bahasa Melayu"}
                   </span>
-                  <h2 dir={post.lang === "ar" ? "rtl" : undefined} className="text-xl font-black text-slate-900 mt-3 mb-3 leading-snug">{post.title}</h2>
-                  <p className="text-slate-600 text-sm leading-relaxed flex-1">{post.description}</p>
+                  <h2 lang={post.lang ?? "en"} dir={post.lang === "ar" ? "rtl" : undefined} className="text-xl font-black text-slate-900 mt-3 mb-3 leading-snug">{post.title}</h2>
+                  <p lang={post.lang ?? "en"} className="text-slate-600 text-sm leading-relaxed flex-1">{post.description}</p>
                   <div className="mt-5 flex items-center justify-between text-sm font-bold text-slate-500">
                     <span className="inline-flex items-center gap-1">
                       <Clock size={14} /> {post.readMinutes} min read
