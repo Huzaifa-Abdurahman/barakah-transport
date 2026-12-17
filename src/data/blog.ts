@@ -8,6 +8,7 @@ import { TRANSPORT_POSTS } from "./blog-transport";
 import { INDONESIAN_POSTS } from "./blog-id";
 import { INDONESIAN_POSTS_2 } from "./blog-id-2";
 import { ARABIC_POSTS } from "./blog-ar";
+import { ARRIVAL_AND_RAIL_POSTS } from "./blog-arrival-and-rail";
 
 export interface BlogSection {
   heading: string;
@@ -28,11 +29,12 @@ export interface BlogPost {
   relatedRoute: string; // slug of a route or ziyarat page in data/routes.ts
   intro: string;
   sections: BlogSection[];
-  lang?: "en" | "id" | "ar"; // content language; defaults to English
+  lang?: "en" | "id" | "ar" | "ms"; // content language; defaults to English
   image?: string; // hero and social image, under /public/blog
   imageAlt?: string;
   imageCredit?: string; // required for licensed images, e.g. Unsplash photographer
   summary?: string; // answer-first summary shown above the article for readers and AI search
+  references?: { label: string; href: string }[]; // official sources and connected guides
   faqs?: { q: string; a: string }[]; // visible FAQ and FAQPage structured data
 }
 
@@ -389,6 +391,6 @@ const CORE_POSTS: BlogPost[] = [
 ];
 
 // Posts are kept in separate files by topic. Add new posts there, not here.
-export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...ZIYARAT_POSTS, ...TRANSPORT_POSTS, ...INDONESIAN_POSTS, ...INDONESIAN_POSTS_2, ...ARABIC_POSTS];
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...ZIYARAT_POSTS, ...TRANSPORT_POSTS, ...INDONESIAN_POSTS, ...INDONESIAN_POSTS_2, ...ARABIC_POSTS, ...ARRIVAL_AND_RAIL_POSTS];
 
 export const BLOG_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(BLOG_POSTS.map((p) => [p.slug, p]));
