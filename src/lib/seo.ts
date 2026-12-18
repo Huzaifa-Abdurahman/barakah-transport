@@ -8,6 +8,7 @@ interface PageMetaInput {
   description: string;
   path: string; // e.g. "/about"; the canonical is built from this
   image?: string;
+  imageAlt?: string;
   keywords?: string[]; // meta keywords; Google ignores them, other tools read them
   article?: { publishedAt: string; modifiedAt: string }; // sets article Open Graph type and dates
   locale?: string; // Open Graph locale, e.g. "id_ID" for Indonesian pages
@@ -21,6 +22,7 @@ export function pageMetadata({
   description,
   path,
   image = "/og-default.jpg",
+  imageAlt,
   keywords,
   article,
   locale = "en_US",
@@ -30,7 +32,7 @@ export function pageMetadata({
   const url = absoluteUrl(path);
   const siteName = brand ?? BUSINESS.name;
   const ogTitle = `${title} | ${siteName}`;
-  const ogImages = [{ url: absoluteUrl(image), width: 1200, height: 630, alt: `${title}, ${siteName}` }];
+  const ogImages = [{ url: absoluteUrl(image), width: 1200, height: 630, alt: imageAlt ?? `${title}, ${siteName}` }];
 
   const openGraph: NonNullable<Metadata["openGraph"]> = article
     ? {
@@ -66,7 +68,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title: ogTitle,
       description,
-      images: [absoluteUrl(image)],
+      images: imageAlt ? [{ url: absoluteUrl(image), alt: imageAlt }] : [absoluteUrl(image)],
     },
   };
 }

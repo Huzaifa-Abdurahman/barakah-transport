@@ -9,6 +9,7 @@ import { INDONESIAN_POSTS } from "./blog-id";
 import { INDONESIAN_POSTS_2 } from "./blog-id-2";
 import { ARABIC_POSTS } from "./blog-ar";
 import { ARRIVAL_AND_RAIL_POSTS } from "./blog-arrival-and-rail";
+import { BLOG_COVER_ALTS, hasEditorialBlogCover } from "./blog-cover-alts";
 
 export interface BlogSection {
   heading: string;
@@ -391,6 +392,17 @@ const CORE_POSTS: BlogPost[] = [
 ];
 
 // Posts are kept in separate files by topic. Add new posts there, not here.
-export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...ZIYARAT_POSTS, ...TRANSPORT_POSTS, ...INDONESIAN_POSTS, ...INDONESIAN_POSTS_2, ...ARABIC_POSTS, ...ARRIVAL_AND_RAIL_POSTS];
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...ZIYARAT_POSTS, ...TRANSPORT_POSTS, ...INDONESIAN_POSTS, ...INDONESIAN_POSTS_2, ...ARABIC_POSTS, ...ARRIVAL_AND_RAIL_POSTS].map((post): BlogPost => {
+  if (!hasEditorialBlogCover(post.slug)) return post;
+  const imageCredit = post.lang === "ms"
+    ? "Ilustrasi editorial, bukan foto lokasi atau armada sebenar."
+    : "Ilustrasi editorial, bukan foto lokasi atau armada sebenarnya.";
+  return {
+    ...post,
+    image: `/blog/${post.slug}-cover.webp`,
+    imageAlt: BLOG_COVER_ALTS[post.slug],
+    imageCredit,
+  };
+});
 
 export const BLOG_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(BLOG_POSTS.map((p) => [p.slug, p]));
