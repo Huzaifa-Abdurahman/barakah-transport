@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MessageCircle, CalendarCheck, Clock } from "lucide-react";
 import { BLOG_POSTS, BLOG_BY_SLUG, type BlogPost } from "@/data/blog";
+import { hasEditorialBlogCover } from "@/data/blog-cover-alts";
 import { ROUTE_BY_SLUG } from "@/data/routes";
 import { whatsappLink } from "@/config/business";
 import { pageMetadata } from "@/lib/seo";
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: `/blog/${post.slug}`,
     keywords: post.keywords,
     image: post.image,
+    imageAlt: hasEditorialBlogCover(post.slug) ? post.imageAlt : undefined,
     locale: post.lang === "id" ? "id_ID" : post.lang === "ar" ? "ar_SA" : post.lang === "ms" ? "ms_MY" : "en_US",
     article: { publishedAt: post.publishedAt, modifiedAt: post.updatedAt },
   });
