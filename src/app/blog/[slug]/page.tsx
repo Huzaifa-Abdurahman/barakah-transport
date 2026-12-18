@@ -187,9 +187,11 @@ export default async function BlogPostPage({ params }: Props) {
                 <a href={waHref} className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[var(--yellow-main)] text-black hover:bg-yellow-500 font-black px-8 py-4 rounded-xl transition-colors">
                   <MessageCircle size={20} /> {L.ask}
                 </a>
+                {post.slug !== "umrah-bawa-bayi-stroller-kursi-anak-jeddah" && (
                 <Link href="/book" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white border-2 border-slate-200 text-slate-800 hover:bg-slate-50 font-black px-8 py-4 rounded-xl transition-colors">
                   <CalendarCheck size={20} /> {isNewGuide && isId ? "Kirim pertanyaan" : L.book}
                 </Link>
+                )}
               </div>
             </aside>
           )}

@@ -615,4 +615,96 @@ export const INDONESIAN_POSTS_2: BlogPost[] = [
       },
     ],
   },
+  {
+    "slug": "umrah-bawa-bayi-stroller-kursi-anak-jeddah",
+    "title": "Umrah Bawa Bayi: Stroller dan Kursi Anak dari Jeddah ke Makkah",
+    "description": "Panduan jemaah Indonesia yang umrah bersama bayi: cek aturan stroller maskapai, konfirmasi kursi anak, dan siapkan ruang bagasi untuk transfer Jeddah–Makkah.",
+    "category": "Travel Tips",
+    "lang": "id",
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "readMinutes": 4,
+    "primaryKeyword": "umrah bawa bayi stroller kursi anak",
+    "keywords": [
+      "umrah bawa bayi",
+      "stroller umrah",
+      "kursi anak taksi Jeddah",
+      "transfer Jeddah ke Makkah bawa bayi",
+      "taksi umrah keluarga Indonesia"
+    ],
+    "relatedRoute": "jeddah-airport-to-makkah-taxi",
+    "summary": "Jika umrah bersama bayi, konfirmasi dua hal secara terpisah: cara maskapai membawa stroller dan kursi anak, serta kecocokan kursi anak dengan kendaraan dari Bandara Jeddah ke hotel. Kirim jumlah penumpang, dimensi stroller terlipat, jumlah koper, dan kebutuhan kursi anak sebelum menyetujui kendaraan.",
+    "intro": "Sebuah mobil bisa punya cukup kursi untuk keluarga Anda, tetapi tidak cukup ruang setelah stroller dan koper dimuat. Sebaliknya, stroller yang diterima maskapai belum tentu langsung bisa diambil saat turun dari pesawat. Urus setiap perpindahan secara terpisah, terutama jika ada penerbangan sambungan atau jika Anda membawa perlengkapan sendiri.",
+    "image": "/blog/taksi-umrah-keluarga.jpg",
+    "imageAlt": "Kendaraan keluarga untuk perjalanan umrah",
+    "imageCredit": "Foto armada: Barakah Transport Service",
+    "sections": [
+      {
+        "heading": "Tanyakan cara membawa dan mengambil stroller",
+        "paragraphs": [
+          "Sebelum berangkat, tanyakan apakah stroller perlu diserahkan di konter atau bisa digunakan hingga pintu keberangkatan. Tanyakan juga di mana Anda harus mengambilnya di Jeddah. Untuk penerbangan sambungan, periksa aturan maskapai yang mengoperasikan setiap segmen; jangan berasumsi aturan penerbangan pertama berlaku sampai tujuan.",
+          "Jika stroller tidak langsung tersedia saat turun, pikirkan bagaimana satu orang dewasa akan mendampingi bayi sementara yang lain mengambil bagasi. Simpan barang yang dibutuhkan sebelum sampai hotel di satu tas yang mudah dijangkau."
+        ]
+      },
+      {
+        "heading": "Konfirmasi kursi anak, bukan hanya jumlah tempat duduk",
+        "paragraphs": [
+          "Sampaikan bahwa ada anak yang memerlukan kursi khusus. Sebutkan usia dan ukuran anak seperlunya saat memilih jenis kursi, lalu tanyakan apakah Anda harus membawa sendiri atau penyedia transportasi dapat menyiapkan kursi yang sesuai. Jika membawa kursi sendiri, simpan petunjuk pemasangannya dan pastikan kendaraan mendukung pemasangan tersebut.",
+          "Panduan NHTSA yang ditautkan di bawah menyarankan pemilihan berdasarkan usia dan ukuran anak serta kecocokan dengan kendaraan. Ini prinsip keselamatan umum, bukan pernyataan tentang aturan hukum di Arab Saudi atau tentang perlengkapan yang disediakan Barakah. Jika pilihan yang cocok belum dikonfirmasi, jangan mengandalkannya."
+        ]
+      },
+      {
+        "heading": "Kirim ukuran stroller terlipat dan jumlah koper",
+        "paragraphs": [
+          "Jelaskan apakah stroller lipat kecil, ukuran penuh, atau ganda. Ukur panjang, lebar, dan tinggi dalam posisi terlipat. Hitung koper besar dan kecil secara terpisah; tambahkan kursi anak jika dibawa sebagai barang terpisah. Jika perlu dua kursi anak, sebutkan keduanya: jumlah tempat duduk belum menjawab apakah konfigurasi kursi dan bagasi Anda bisa digunakan bersamaan."
+        ]
+      },
+      {
+        "heading": "Salin daftar ini sebelum bertanya melalui WhatsApp",
+        "paragraphs": [
+          "Kirim rincian awal tanpa foto paspor atau identitas anak. Pertanyaan belum merupakan konfirmasi perjalanan; tunggu jawaban tertulis tentang kendaraan dan perlengkapannya."
+        ],
+        "bullets": [
+          "Tanggal dan waktu kedatangan menurut waktu Saudi, serta nomor penerbangan: ___",
+          "Rute dan nama hotel di Makkah: ___",
+          "Jumlah dewasa, anak, dan bayi: ___",
+          "Jumlah kursi anak yang dibutuhkan; bawa sendiri atau tanyakan ketersediaan: ___",
+          "Ukuran stroller setelah dilipat dan jumlah koper: ___",
+          "Detail kendaraan, ruang bagasi, dan kursi yang sudah dikonfirmasi: ___"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "NHTSA: panduan umum memilih kursi anak dan mencocokkannya dengan kendaraan",
+        "href": "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats"
+      },
+      {
+        "label": "Garuda Indonesia: contoh kebijakan bagasi dan stroller (cek maskapai Anda)",
+        "href": "https://www.garuda-indonesia.com/static/en/garuda-indonesia-experience/baggage-info.html?lang=en&loc=oc"
+      },
+      {
+        "label": "Barakah: cara menghitung kapasitas koper taksi umrah",
+        "href": "/blog/kapasitas-koper-taksi-umrah"
+      },
+      {
+        "label": "Barakah: titik temu di Bandara Jeddah",
+        "href": "/blog/titik-jemput-bandara-jeddah-terminal"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah stroller dan kursi mobil anak sama?",
+        "a": "Tidak. Stroller membantu orang tua berjalan bersama anak. Untuk perjalanan di mobil, pastikan kursi anak yang sesuai dan kompatibel dengan kendaraan."
+      },
+      {
+        "q": "Bisakah saya menggunakan stroller sampai pintu pesawat?",
+        "a": "Tanyakan kepada maskapai yang mengoperasikan penerbangan Anda. Cara penyerahan dan pengambilan bisa berbeda menurut penerbangan, bandara, dan jenis stroller."
+      },
+      {
+        "q": "Apakah semua kendaraan memiliki kursi anak?",
+        "a": "Jangan menganggap kursi anak tersedia. Sebutkan kebutuhan Anda dan tunggu konfirmasi perlengkapan serta kecocokannya dengan kendaraan."
+      }
+    ]
+  },
 ];
