@@ -12,6 +12,7 @@ import { ARRIVAL_AND_RAIL_POSTS } from "./blog-arrival-and-rail";
 import { DEC23_TRAVEL_POSTS } from "./blog-travel-2026-12-23";
 import { DEC24_TRAVEL_POSTS } from "./blog-travel-2026-12-24";
 import { DEC25_TRAVEL_POSTS } from "./blog-travel-2026-12-25";
+import { DEC26_TRAVEL_POSTS } from "./blog-travel-2026-12-26";
 import { BLOG_COVER_ALTS, hasEditorialBlogCover } from "./blog-cover-alts";
 
 export interface BlogSection {
@@ -395,7 +396,7 @@ const CORE_POSTS: BlogPost[] = [
 ];
 
 // Posts are kept in separate files by topic. Add new posts there, not here.
-export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...ZIYARAT_POSTS, ...TRANSPORT_POSTS, ...INDONESIAN_POSTS, ...INDONESIAN_POSTS_2, ...ARABIC_POSTS, ...ARRIVAL_AND_RAIL_POSTS, ...DEC23_TRAVEL_POSTS, ...DEC24_TRAVEL_POSTS, ...DEC25_TRAVEL_POSTS].map((post): BlogPost => {
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...ZIYARAT_POSTS, ...TRANSPORT_POSTS, ...INDONESIAN_POSTS, ...INDONESIAN_POSTS_2, ...ARABIC_POSTS, ...ARRIVAL_AND_RAIL_POSTS, ...DEC23_TRAVEL_POSTS, ...DEC24_TRAVEL_POSTS, ...DEC25_TRAVEL_POSTS, ...DEC26_TRAVEL_POSTS].map((post): BlogPost => {
   if (!hasEditorialBlogCover(post.slug)) return post;
   const imageCredit = post.lang === "ms"
     ? "Ilustrasi editorial, bukan foto lokasi atau armada sebenar."
