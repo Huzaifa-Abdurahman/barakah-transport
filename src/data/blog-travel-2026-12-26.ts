@@ -685,3 +685,348 @@ const DEC27_TRAVEL_POSTS: BlogPost[] = [
   }
 ];
 DEC26_TRAVEL_POSTS.push(...DEC27_TRAVEL_POSTS);
+
+
+const DEC28_TRAVEL_POSTS: BlogPost[] = [
+  {
+    "slug": "madinah-airport-porter-trolley-transfer",
+    "lang": "en",
+    "title": "Madinah Airport Luggage Trolleys and Porters: Plan the Transfer to Your Hotel",
+    "description": "Plan how to move suitcases from the Madinah airport baggage hall to your hotel transfer, including porter assistance, trolley use and the vehicle meeting point.",
+    "primaryKeyword": "Madinah airport luggage trolley porter",
+    "keywords": [
+      "Madinah airport luggage trolley porter"
+    ],
+    "relatedRoute": "madinah-airport-transfer",
+    "intro": "A group can be ready to leave the arrivals hall yet still need help moving several suitcases. Decide how to move the luggage within the airport before deciding which car will take you to the hotel.",
+    "summary": "Madinah Airport lists baggage trolleys and staffed porter assistance. Use the airport service for luggage movement and confirm the vehicle meeting point separately. A porter does not substitute for mobility assistance or a vehicle booking.",
+    "sections": [
+      {
+        "heading": "Count luggage before moving away from baggage collection",
+        "paragraphs": [
+          "Match the number of checked bags to the travellers and make sure speciality items have been collected. Keep the airline help desk in mind if anything is missing. The airport lists trolleys in passenger and parking areas; use them only for luggage, not as a seat or a walking support.",
+          "Agree that one person checks the bags while another accompanies family members who need rest. If a bag is damaged or absent, deal with the airline or ground handler before telling the driver the whole group is ready."
+        ]
+      },
+      {
+        "heading": "When to ask for a porter",
+        "paragraphs": [
+          "The airport has a separate porter service in its arrival and departure halls. Look for the official service and confirm its current terms and charges on arrival. A family that can comfortably move two bags may not need this assistance, but a larger group can ask staff where the handover to the car takes place.",
+          "Airport luggage support and passenger mobility support are separate. Ask the airline or airport for the appropriate passenger assistance if someone cannot walk to the vehicle rather than asking a porter to provide it."
+        ]
+      },
+      {
+        "heading": "Give the transfer company a realistic luggage count",
+        "paragraphs": [
+          "Send the number of people, ordinary suitcases, large cases and hand luggage before booking. Mention foldable equipment separately and ask whether the proposed vehicle can carry the actual pieces with passengers seated. Do not assume that a vehicle with enough seats has enough luggage capacity.",
+          "At the airport, send your agreed contact a short update once you know whether you still need assistance. Confirm the public meeting point and only load luggage after matching the vehicle to the booking."
+        ]
+      },
+      {
+        "heading": "Check the bags again at the hotel",
+        "paragraphs": [
+          "Use the same count when unloading. Have one traveller inspect the vehicle and another check that hotel staff have all the bags. Keep key medication and documents with the traveller. For a Barakah Madinah transfer enquiry, include luggage and access requirements and wait for confirmation of the arrangement."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are airport trolleys the same as porter assistance?",
+        "a": "No. A trolley is equipment you use to move luggage; a porter is a separate staffed service."
+      },
+      {
+        "q": "Does the airport porter confirm my hotel transfer?",
+        "a": "No. Confirm your car, public pickup location and luggage capacity with the transport provider."
+      }
+    ],
+    "references": [
+      {
+        "label": "Madinah Airport: porter services",
+        "href": "https://madinahairport.com/en-EN/airport-services-facilities/page/porters"
+      },
+      {
+        "label": "Madinah Airport: passenger facilities",
+        "href": "https://www.madinahairport.com/en-EN/airport-services-facilities"
+      },
+      {
+        "label": "Madinah airport taxi to hotel guide",
+        "href": "/blog/madinah-airport-taxi-to-hotel-guide"
+      }
+    ],
+    "category": "Travel Tips",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "readMinutes": 4
+  },
+  {
+    "slug": "bas-ulang-alik-lapangan-terbang-madinah-atau-teksi",
+    "lang": "ms",
+    "title": "Bas Ulang-alik Lapangan Terbang Madinah atau Teksi ke Hotel?",
+    "description": "Bandingkan perjalanan bas ulang-alik dan teksi dari lapangan terbang Madinah berdasarkan lokasi hotel, pertukaran kenderaan, bagasi dan keperluan keluarga.",
+    "primaryKeyword": "bas ulang-alik lapangan terbang Madinah atau teksi",
+    "keywords": [
+      "bas ulang-alik lapangan terbang Madinah atau teksi"
+    ],
+    "relatedRoute": "madinah-airport-transfer",
+    "intro": "Selepas mendarat di Madinah, pilihan yang sesuai bergantung pada destinasi sebenar selepas turun kenderaan. Perjalanan ke Masjid Nabawi tidak semestinya sama dengan perjalanan terus ke pintu hotel.",
+    "summary": "Lapangan terbang Madinah menyenaraikan bas ulang-alik ke kawasan Masjid Nabawi serta perkhidmatan teksi. Semak lokasi hentian, jadual semasa dan jarak sebenar ke hotel sebelum memilih. Jika perlu terus ke hotel dengan banyak bagasi, minta sebut harga pengangkutan yang sesuai.",
+    "sections": [
+      {
+        "heading": "Bandingkan dari terminal hingga ke lobi",
+        "paragraphs": [
+          "Buka alamat hotel dan lihat laluan terakhir dari hentian bas yang disahkan. Jangan hanya membandingkan masa dalam kenderaan. Masukkan masa mencari hentian, menunggu, menurunkan bagasi dan berjalan. Semak dengan hotel jika akses pintu masuk berbeza daripada alamat peta.",
+          "Rujuk laman pengangkutan rasmi lapangan terbang untuk pilihan semasa. Jangan gunakan jadual lama dalam kumpulan pesanan sebagai maklumat pasti."
+        ]
+      },
+      {
+        "heading": "Bila bas lebih praktikal",
+        "paragraphs": [
+          "Sekiranya hentian sesuai dengan lokasi hotel, jadual sepadan dengan ketibaan dan semua ahli mampu mengurus beg masing-masing, pertimbangkan bas. Pastikan anda tahu tempat mengambil kenderaan dan langkah seterusnya selepas turun. Semak arahan bagasi dengan operator bas."
+        ]
+      },
+      {
+        "heading": "Bila perlu meminta pengangkutan terus",
+        "paragraphs": [
+          "Apabila bergerak dengan anak kecil, warga emas atau beg besar, pengurangan pertukaran kenderaan mungkin lebih penting. Bandingkan tawaran teksi berdasarkan kapasiti sebenar, terminal dan alamat hotel. Beritahu operator jika seseorang memerlukan bantuan mobiliti dan minta pilihan yang disahkan, bukan andaian bahawa semua kereta boleh memuatkan peralatan.",
+          "Contoh maklumat untuk sebut harga: tarikh, nombor penerbangan, terminal jika diketahui, empat penumpang, empat beg dan nama hotel. Terangkan jika perjalanan perlu berakhir di pintu masuk tertentu."
+        ]
+      },
+      {
+        "heading": "Sediakan pilihan jika rancangan berubah",
+        "paragraphs": [
+          "Jika bas tidak sesuai dengan jadual sebenar selepas proses ketibaan, rujuk pilihan rasmi di terminal. Elakkan membuat dua tempahan berbayar yang bertindih tanpa menyemak syarat pembatalan. Jika ingin mendapatkan tawaran Barakah, sahkan dahulu status penjemputan sebelum menolak pilihan lain."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Adakah bas ulang-alik membawa saya ke setiap hotel?",
+        "a": "Jangan anggap begitu. Semak hentian semasa dan laluan berjalan dari hentian ke hotel sebenar anda."
+      },
+      {
+        "q": "Bolehkah teksi membawa semua bagasi kami?",
+        "a": "Sahkan jenis dan bilangan beg bersama jumlah penumpang kepada operator sebelum menempah."
+      }
+    ],
+    "references": [
+      {
+        "label": "Lapangan Terbang Madinah: pilihan pengangkutan (English)",
+        "href": "https://madinahairport.com/en-EN/to-from-the-airport"
+      },
+      {
+        "label": "Panduan pengangkutan hotel dan stesen Madinah",
+        "href": "/blog/hotel-madinah-ke-stesen-haramain"
+      }
+    ],
+    "category": "Travel Tips",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "readMinutes": 4
+  },
+  {
+    "slug": "titik-kumpul-keluarga-masjidil-haram-ke-hotel",
+    "lang": "id",
+    "title": "Titik Kumpul Keluarga di Masjidil Haram Sebelum Kembali ke Hotel",
+    "description": "Sepakati titik kumpul yang mudah dikenali, kontak pendamping dan rencana kembali ke hotel Makkah ketika anggota keluarga terpisah di sekitar Masjidil Haram.",
+    "primaryKeyword": "titik kumpul keluarga di Masjidil Haram",
+    "keywords": [
+      "titik kumpul keluarga di Masjidil Haram"
+    ],
+    "relatedRoute": "makkah-ziyarat-tour",
+    "intro": "Rombongan keluarga bisa tiba di lokasi yang sama tetapi keluar melalui pintu berbeda. Jangan menjadikan jadwal kendaraan sebagai satu-satunya patokan untuk berkumpul kembali. Buat rencana yang juga dapat dipakai saat ponsel tidak berfungsi.",
+    "summary": "Nusuk menganjurkan keluarga menetapkan titik temu sebelumnya dan menyediakan informasi layanan bantuan bagi orang tersesat di Masjidil Haram. Pilih satu titik kumpul yang mudah dikenali dan pisahkan dari titik jemput kendaraan yang harus dapat diakses secara sah.",
+    "sections": [
+      {
+        "heading": "Tentukan rencana sebelum meninggalkan hotel",
+        "paragraphs": [
+          "Pilih titik kumpul berdasarkan petunjuk pengelola kawasan dan kondisi saat itu, bukan hanya sebuah pin peta. Tuliskan nama hotel dan nomor pendamping pada kartu yang dapat dibawa anggota keluarga. Jangan meletakkan nomor paspor pada kartu yang terlihat publik.",
+          "Jika keluarga berjalan dalam kelompok kecil, pastikan setiap kelompok mengetahui kontak utama. Tentukan kapan harus meminta petugas bantuan bila seseorang belum ditemukan."
+        ]
+      },
+      {
+        "heading": "Bedakan lokasi bertemu dan lokasi naik kendaraan",
+        "paragraphs": [
+          "Titik kumpul untuk pejalan kaki mungkin tidak bisa dijangkau kendaraan. Setelah anggota keluarga lengkap, konfirmasikan lokasi penjemputan publik yang sesuai dengan arahan petugas dan pengemudi. Jangan meminta kendaraan memasuki area terbatas atau berdiri di jalur orang ramai.",
+          "Simpan nama dan petunjuk menuju dua lokasi itu secara terpisah. Beri tahu pengemudi bila belum siap, bukan berpindah lokasi sendiri tanpa menyampaikan perubahan."
+        ]
+      },
+      {
+        "heading": "Jika seorang anggota belum kembali",
+        "paragraphs": [
+          "Jangan mengirim seluruh rombongan mengejar orang tersebut ke arah berbeda. Tetapkan satu pendamping sebagai penghubung dan gunakan bantuan resmi. Nusuk memuat panduan kantor bantuan bagi orang tersesat; gunakan petunjuk terkini dari petugas di lokasi. Jika ada keadaan darurat, ikuti bantuan resmi setempat.",
+          "Jelaskan informasi yang diperlukan kepada petugas, bukan kepada orang asing. Jika rombongan sudah lengkap, hubungi pengendali transportasi untuk memastikan kembali waktu dan tempat jemput."
+        ]
+      },
+      {
+        "heading": "Rencanakan perjalanan pulang dengan fleksibel",
+        "paragraphs": [
+          "Bagi keluarga yang membutuhkan waktu tambahan untuk berjalan, istirahat atau beribadah, beri ruang dalam jadwal. Untuk meminta perjalanan lokal di Makkah kepada Barakah, sampaikan nama hotel, jumlah penumpang dan lokasi yang dapat dijangkau kendaraan; tunggu konfirmasi lokasi serta ketersediaan sebelum berangkat."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah titik kumpul keluarga sama dengan titik jemput taksi?",
+        "a": "Belum tentu. Pilih titik kumpul pejalan kaki terlebih dahulu, lalu pastikan titik jemput kendaraan sesuai akses yang berlaku."
+      },
+      {
+        "q": "Siapa yang harus dihubungi jika keluarga terpisah?",
+        "a": "Hubungi pendamping dan mintalah bantuan petugas resmi. Panduan Nusuk menjelaskan layanan bantuan bagi orang tersesat."
+      }
+    ],
+    "references": [
+      {
+        "label": "Nusuk: layanan di Masjidil Haram",
+        "href": "https://www.nusuk.sa/id/coming-for-umrah/haram-services/"
+      },
+      {
+        "label": "Panduan taksi hotel ke Masjidil Haram",
+        "href": "/blog/taksi-hotel-ke-masjidil-haram"
+      }
+    ],
+    "category": "Travel Tips",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "readMinutes": 4
+  },
+  {
+    "slug": "bungkus-koper-bandara-jeddah-sebelum-checkin",
+    "lang": "id",
+    "title": "Bungkus Koper di Bandara Jeddah Sebelum Check-in: Susun Waktu dari Hotel",
+    "description": "Atur waktu berangkat dari hotel untuk membungkus koper di Bandara Jeddah, memeriksa aturan maskapai, dan menyelesaikan check-in tanpa terburu-buru.",
+    "primaryKeyword": "bungkus koper Bandara Jeddah sebelum check-in",
+    "keywords": [
+      "bungkus koper Bandara Jeddah sebelum check-in"
+    ],
+    "relatedRoute": "jeddah-airport-to-makkah-taxi",
+    "intro": "Jika ingin menggunakan layanan pembungkusan koper sebelum perjalanan pulang, periksa urutan kegiatan di terminal. Membungkus koper bukan pengganti pemeriksaan bagasi oleh maskapai dan tidak menjadikan koper otomatis memenuhi batas berat atau ukuran.",
+    "summary": "Bandara Jeddah mencantumkan layanan pembungkusan bagasi. Konfirmasikan lokasi dan ketersediaan untuk terminal penerbangan Anda, periksa berat dan aturan maskapai, lalu sisihkan waktu tambahan jika ingin menggunakannya sebelum check-in.",
+    "sections": [
+      {
+        "heading": "Siapkan koper di hotel terlebih dahulu",
+        "paragraphs": [
+          "Cocokkan jumlah tas dengan tiket dan ketentuan maskapai yang benar-benar mengoperasikan penerbangan. Simpan dokumen perjalanan dan barang yang harus dapat diakses dalam tas yang sesuai aturan kabin. Jangan membungkus barang yang masih harus dikeluarkan untuk pemeriksaan.",
+          "Periksa apakah barang khusus perlu penanganan tersendiri. Panduan layanan bandara tidak menggantikan aturan pengangkutan maskapai."
+        ]
+      },
+      {
+        "heading": "Cari layanan berdasarkan terminal keberangkatan",
+        "paragraphs": [
+          "KAIA menyediakan direktori pembungkusan bagasi. Pastikan lokasi pada terminal keberangkatan yang dikonfirmasi, bukan terminal saat Anda tiba beberapa hari sebelumnya. Tanyakan biaya dan ketersediaan saat di lokasi; jangan mengandalkan tarif atau waktu layanan dari foto lama.",
+          "Jika petugas maskapai meminta koper diperiksa kembali, ikuti arahan mereka. Pembungkusan bukan izin untuk melewati pemeriksaan atau jaminan bahwa bagasi akan diterima."
+        ]
+      },
+      {
+        "heading": "Susun waktu mundur dari jadwal penerbangan",
+        "paragraphs": [
+          "Mulai dengan batas check-in maskapai, lalu perhitungkan waktu berjalan dari titik turun, antrean, pemeriksaan dan kegiatan tambahan. Masukkan kebutuhan keluarga yang berjalan lebih lambat. Jika waktu mengejar penerbangan terlalu sempit, utamakan mengikuti proses check-in daripada mencari layanan tambahan."
+        ]
+      },
+      {
+        "heading": "Berikan rincian kepada penjemput",
+        "paragraphs": [
+          "Saat meminta penjemputan hotel menuju Jeddah kepada Barakah, kirim tanggal, nomor penerbangan, alamat hotel, jumlah penumpang dan tas, serta terminal yang sudah dikonfirmasi. Nyatakan bahwa Anda ingin menyediakan waktu untuk pembungkusan, bukan meminta pengemudi menjamin proses di terminal. Jika terminal berubah, perbarui konfirmasi sebelum kendaraan berangkat."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah koper yang sudah dibungkus pasti diterima maskapai?",
+        "a": "Tidak. Batas berat, ukuran dan ketentuan barang tetap mengikuti maskapai dan pemeriksaan yang berlaku."
+      },
+      {
+        "q": "Apakah harus membungkus koper sebelum naik kendaraan?",
+        "a": "Tidak. Pertimbangkan kebutuhan Anda dan periksa layanan di terminal; siapkan bagasi sesuai aturan maskapai sejak dari hotel."
+      }
+    ],
+    "references": [
+      {
+        "label": "KAIA: layanan pembungkusan bagasi (English)",
+        "href": "https://www.kaia.sa/en/Airport-Services/Baggage-services/Baggage-wrapping"
+      },
+      {
+        "label": "KAIA: panduan penumpang dan bagasi (English)",
+        "href": "https://www.kaia.sa/en/FAQ"
+      },
+      {
+        "label": "Panduan taksi pulang ke Bandara Jeddah",
+        "href": "/blog/taksi-bandara-jeddah-pulang"
+      }
+    ],
+    "category": "Travel Tips",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "readMinutes": 4
+  },
+  {
+    "slug": "semak-pengangkutan-pakej-umrah-sebelum-tempah-teksi",
+    "lang": "ms",
+    "title": "Pengangkutan dalam Pakej Umrah: Semak Sebelum Menempah Teksi Tambahan",
+    "description": "Kenal pasti perjalanan yang sudah termasuk dalam pakej Umrah, cara menyemak jemputan lapangan terbang dan bila perlu membuat pertanyaan pengangkutan tambahan.",
+    "primaryKeyword": "semak pengangkutan pakej Umrah sebelum tempah teksi",
+    "keywords": [
+      "semak pengangkutan pakej Umrah sebelum tempah teksi"
+    ],
+    "relatedRoute": "jeddah-airport-to-makkah-taxi",
+    "intro": "Pakej Umrah yang menyenaraikan penginapan dan pengangkutan mungkin mempunyai aturan perjalanan tertentu. Jangan membuat tempahan kedua hanya kerana belum menerima nama pemandu. Tentukan dahulu perjalanan yang telah disahkan oleh penyedia pakej.",
+    "summary": "Semak jadual dan pengesahan perkhidmatan dalam pakej, kemudian tanya penyedia tentang perjalanan yang tidak termasuk atau perlu diubah. Nusuk menerangkan pilihan pakej dan jenis pengangkutan; butiran sebenar bergantung pada tempahan individu.",
+    "sections": [
+      {
+        "heading": "Bina senarai perjalanan mengikut urutan",
+        "paragraphs": [
+          "Tulis setiap perjalanan secara berasingan: lapangan terbang ke hotel, perpindahan antara bandar, lawatan tempatan serta perjalanan pulang. Bagi setiap perjalanan, tandakan sama ada disahkan dalam pakej, belum pasti, atau tidak termasuk. Catat tarikh dan destinasi serta nombor rujukan tempahan sendiri.",
+          "Semak bahagian pengangkutan dan itinerari pada pengesahan pakej, bukan hanya penerangan umum sebelum membeli. Pakej yang berlainan boleh membenarkan pilihan pengangkutan yang berlainan."
+        ]
+      },
+      {
+        "heading": "Sahkan perkara yang belum jelas",
+        "paragraphs": [
+          "Tanya penyedia pakej siapa yang mengurus penjemputan, lokasi pertemuan, bilangan penumpang dan aturan bagasi. Jika tidak menemukan pengesahan, minta penjelasan bertulis. Jangan menyerahkan pasport atau butiran pembayaran kepada saluran yang tidak disahkan.",
+          "Jika mengikuti rombongan, rujuk penyelaras sebelum menempah perjalanan berasingan agar perubahan tidak bercanggah dengan jadual rombongan."
+        ]
+      },
+      {
+        "heading": "Gunakan pertanyaan tambahan untuk perjalanan sebenar yang diperlukan",
+        "paragraphs": [
+          "Contoh: pakej mengesahkan pemindahan antara hotel Makkah dan Madinah tetapi belum jelas tentang lawatan tempatan. Tanya penyedia dahulu sama ada lawatan itu termasuk. Jika tidak, barulah dapatkan sebut harga untuk perjalanan yang berasingan. Senaraikan masa, lokasi mula dan akhir, penumpang serta bagasi jika ada.",
+          "Tawaran tambahan bukan pengesahan bahawa jadual sedia ada telah dibatalkan. Semak syarat perubahan dengan penyedia masing-masing."
+        ]
+      },
+      {
+        "heading": "Simpan satu ringkasan perjalanan bersama keluarga",
+        "paragraphs": [
+          "Hanya masukkan tempahan yang disahkan ke dalam jadual akhir. Beritahu ahli rombongan siapa penghubung bagi setiap perjalanan. Untuk perjalanan yang tidak termasuk, anda boleh meminta tawaran Barakah dengan butiran sebenar, dan tunggu pengesahan sebelum menganggap kenderaan ditempah."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Adakah semua pakej Umrah termasuk teksi peribadi?",
+        "a": "Tidak boleh dianggap demikian. Semak jenis pengangkutan dan pengesahan perjalanan dalam pakej anda."
+      },
+      {
+        "q": "Perlukah saya membatalkan pengangkutan pakej untuk menempah tambahan?",
+        "a": "Tidak semestinya. Tanyakan penyedia pakej terlebih dahulu dan semak aturan perubahan atau pembatalan sebelum membuat tempahan lain."
+      }
+    ],
+    "references": [
+      {
+        "label": "Nusuk: perjalanan Umrah",
+        "href": "https://www.nusuk.sa/ms/umrah/"
+      },
+      {
+        "label": "Nusuk: pembelian pakej",
+        "href": "https://www.nusuk.sa/ms/service/umrah-buy-package/"
+      },
+      {
+        "label": "Panduan rombongan tiba berasingan di Jeddah",
+        "href": "/blog/rombongan-umrah-tiba-berasingan-jeddah"
+      }
+    ],
+    "category": "Travel Tips",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "readMinutes": 4
+  }
+];
+DEC26_TRAVEL_POSTS.push(...DEC28_TRAVEL_POSTS);
